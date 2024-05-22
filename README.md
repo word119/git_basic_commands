@@ -22,8 +22,7 @@ immutably save files in staging area into local repositoy. This is a significant
 It is a local operation.  
 
 ### git push
-upload the changes in local repositoy into remote repositoy. Of course, it has more options, like --set-upstream
-
+upload the changes of local repositoy into remote repositoy. Of course, it has more options, like --set-upstream.  
 It is a remote operation, to synchronize the local repo with remote repo.
 
 ### git status
@@ -47,9 +46,9 @@ ssh-add /home/your_account/.ssh/my_gitlab/id_ed25519
 
 ## save the private key in the ~/.ssh/config file for communication
 \# Hostname for GitLab  
--Host 172.20.0.126  
-  -PreferredAuthentications publickey  
-  -IdentityFile ~/.ssh/my_gitlab/id_ed25519  
+- Item Host 172.20.0.126  
+  - Subitem PreferredAuthentications publickey  
+  - Subitem IdentityFile ~/.ssh/my_gitlab/id_ed25519  
 
 ## add public key in gitlab server
 -> account -> Preferences -> SSH keys -> add new key  
