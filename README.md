@@ -46,10 +46,10 @@ eval $(ssh-agent -s)
 ssh-add /home/your_account/.ssh/my_gitlab/id_ed25519
 
 ## save the private key in the ~/.ssh/config file for communication
-\# Hostname for GitLab
-Host 172.20.0.126  
-    PreferredAuthentications publickey  
-    IdentityFile ~/.ssh/my_gitlab/id_ed25519  
+\# Hostname for GitLab  
+-Host 172.20.0.126  
+  -PreferredAuthentications publickey  
+  -IdentityFile ~/.ssh/my_gitlab/id_ed25519  
 
 ## add public key in gitlab server
 -> account -> Preferences -> SSH keys -> add new key  
