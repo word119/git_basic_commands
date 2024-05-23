@@ -1,5 +1,12 @@
 # git_tutorial
 
+## install version control software "Git" in Ubuntu
+```
+`sudo apt update`
+`sudo apt upgrade`
+`sudo apt install git`
+```
+
 ## useful commands
 
 ### `git clone git@172.20.0.126:essential/compile_process_linker.git`
