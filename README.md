@@ -47,7 +47,7 @@ provides information about modified files, staged changes, branch status, and un
 
 ## save the private key in the ~/.ssh/config file for communication
 ```
-\# Hostname for GitLab  
+# Hostname for GitLab  
 Host 172.20.0.126  
   PreferredAuthentications publickey  
   IdentityFile ~/.ssh/my_gitlab/id_ed25519  
