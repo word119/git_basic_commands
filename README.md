@@ -9,7 +9,7 @@
 
 # (Optional) Step 4: Resolve conflicts if any
 # Edit conflicted files and then:
-`git add <conflicted-file>`
+`git add <conflicted-file>`   
 `git commit`
 
 # Step 5: Push changes to remote main branch
