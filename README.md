@@ -1,4 +1,6 @@
 # git_tutorial
+-[] [A visual and interactive way to learn Git tutorial] (https://learngitbranching.js.org/)
+
 
 ## install version control software "Git" in Ubuntu
 `sudo apt update`  
