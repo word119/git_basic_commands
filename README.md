@@ -10,6 +10,10 @@
 
 ## useful commands
 
+### `git init --initial-branch=your_wish_name`
+create a git repo locally with the first branch of "your wish name"       
+if only `git init`, it also works, the default name is "master"
+
 ### `git clone git@172.20.0.126:essential/compile_process_linker.git`
 via ssh, download a repository with all its branches from remote repository.  
 To spare the typing of username and password by uploading, but have to create key-pair at first
