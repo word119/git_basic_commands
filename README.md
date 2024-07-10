@@ -10,8 +10,8 @@
 
 ## useful commands
 
-### `git init --initial-branch=your_wish_name`
-create a git repo locally with the first branch of "your wish name"       
+### `git init --initial-branch=your_branch_name`
+create a git repo locally with the first branch of "your branch name"       
 if only `git init`, it also works, the default name is "master"
 
 ### `git clone git@172.20.0.126:essential/compile_process_linker.git`
@@ -39,3 +39,9 @@ It is a remote operation, to synchronize the local repo with remote repo.
 
 ### `git status`
 provides information about modified files, staged changes, branch status, and untracked files.
+
+### `git remote set-url origin git@172.20.0.126:essential/xxx.git`
+setup the url for remote repo
+
+### `git push --set-upstream origin your_branch_name`
+Push the branch to the remote repository and set the upstream branch
